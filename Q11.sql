@@ -10,4 +10,4 @@ WHERE state IN ('Uttar Pradesh','Maharastra') AND DATE_PART('year',signup_date)=
 
 SELECT full_name, state, EXTRACT(YEAR FROM signup_date) AS signup_year
 FROM customers
-WHERE state IN ('Uttar Pradesh','Maharastra') AND signup_date BETWEEN DATE '2025-01-01' AND '2026-01-01'
+WHERE state IN ('Uttar Pradesh','Maharastra') AND signup_date BETWEEN DATE '2025-01-01' AND '2026-01-01';
