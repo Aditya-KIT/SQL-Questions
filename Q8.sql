@@ -4,4 +4,4 @@
 SELECT supplier_id,supplier_name,country
 FROM suppliers
 WHERE country IS NOT Null AND country!='India'
-ORDER BY country ASC, supplier_id ASC
+ORDER BY country ASC, supplier_id ASC;
